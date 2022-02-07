@@ -30,7 +30,7 @@ Cuando hay que conquistar, soy todo un profesional. Soy un chico muy ligón, con
 
 ## Enlaces curiosos
 * [Página del profe](https://github.com/Obijuan)
-* [Curso de LTAW](https://github.com/Obijuan/LTAW-Practicas)
+* [Curso de LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 * [Curso pasado de CSAAI (2020/21)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
 
 
