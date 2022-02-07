@@ -12,7 +12,7 @@
 
 ## Sobre mí
 
-Soy un chico divertido, graciosín y extrovertido, y a todos suelo enfadar, Borjatis nunca para y no te dejará en paz.
+Soy un chico divertido, graciosín y extrovertido, y a todos suelo enfadar. Borjatis nunca para y no te dejará en paz.
 Cuando hay que conquistar, soy todo un profesional. Soy un chico muy ligón, con la fuerza de un ciclón.
 
 ### Redes
