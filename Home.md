@@ -41,7 +41,7 @@ Cuando hay que conquistar, soy todo un profesional. Soy un chico muy ligón, con
 
 ----------------------------------------------------------------------------------------------------
 
-La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
+Cosas pendientes:
 
 
 
