@@ -2,44 +2,49 @@
 
 ![](https://github.com/Borjatis/LTAW-Practicas/raw/main/P0/portada_wiki.png)
 
+## Índice
+
+* [Sobre mí](#Sobre-mí)  
+  - [Redes](#Redes)
+* [Equipo utilizado](#Equipo-utilizado)
+* [Enlaces curiosos](#Enlaces-curiosos)
+* [Licencia](#Licencia)
+
+## Sobre mí
+
+Soy un chico divertido, graciosín y extrovertido, y a todos suelo enfadar, Borjatis nunca para y no te dejará en paz.
+Cuando hay que conquistar, soy todo un profesional. Soy un chico muy ligón, con la fuerza de un ciclón.
+
+### Redes
+
+> *Github* --> [Borjatis](https://github.com/Borjatis)   
+
+> *Insta* --> [borjatis](https://www.instagram.com/borjatis/)
+
+## Equipo utilizado
+
+| Marca | Procesador | RAM | Tarjeta gráfica | Sistema Operativo |
+|---------|-------|------|------|------|
+|  *MSI* |   *AMD Ryzen 7 5700G 4.6GHz*   |   *16 GB*  |   *Nvidia Geforce GTX 1650*  |  *Windows 10 64 bits*   |
+
+
+## Enlaces curiosos
+* [Página del profe](https://github.com/Obijuan)
+* [Curso de LTAW](https://github.com/Obijuan/LTAW-Practicas)
+* [Curso pasado de CSAAI (2020/21)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
+
+
+## Licencia
+
+![](https://github.com/Borjatis/LTAW-Practicas/raw/main/P0/CC-BY-SA.png)
+
 
 ----------------------------------------------------------------------------------------------------
 
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+
+
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 
-La página principal deberá incluir los siguientes elementos de Markdown:
-
-* Listas de items
-* Encabezados al menos a 2 niveles
-* Imágenes
-* Enlaces
-* Texto en negrita y en cursiva
-* Al menos una tabla
-
-* Carpeta wiki dentro de cada práctica
-* Las imagenes de la wiki se meten en la carpeta wiki
-
-
-
--------------------------------------
-
-Welcome to the LTAW-Practicas wiki!
-
-Texto en la wiki...
-
-**Esto es un texto en negrita**
-
-**Otro texto renderizado en negrita**
-
-Ejemplo de una imagen:  
-
-![](https://github.com/Borjatis/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
