@@ -1,6 +1,6 @@
 # Bienvenidos a mi Wiki de las Practicas de LTAW 
 
-
+![](https://github.com/Borjatis/LTAW-Practicas/raw/main/P0/portada_wiki.png)
 
 
 ----------------------------------------------------------------------------------------------------
