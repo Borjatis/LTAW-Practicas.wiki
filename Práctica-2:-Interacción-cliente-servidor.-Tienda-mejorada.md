@@ -20,11 +20,22 @@ La tienda en sí, esta formada por una página principal en html, con estilo en 
 
 ### Servidor web (back-end)
 
+En este aspecto, para programar el servidor web se ha utilizado nodejs. Se parece a la P1, solo que esta tienda nos brinda páginas dinámicas. Se tiene una identificación con login, carrito de la compra, procesamiento de compra... Todo ello implementado con javascript utilizando formularios, peticiones ajax, y json. Primero se requieren los módulos necesarios.
+
+Después se define la constante mime para poder manejar,css ,json , imágenes...Luego para acomodar al usar el código, se lee con fs cada html y se convierte en constante. Se leen los productos y sus atributos del fichero json. Se crean unja lista de usuarios registardos y otra de de productos disponibles. Posteriormente se compone una función para asignar la cookie del usuario, otra para el carro parecida la anterior y una para obtener la pagina del producto.
+
+A continuación se crea el servidor, ya explicado en la [práctica anterior](https://github.com/Borjatis/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js:-Tienda-B%C3%A1sica) de otra manera, luego se introducen las paginas de los distintos productos y como se añadirían al carrito, siempre si esta registrado uno. Todo esto lleva al formulario de registro _"login"_, en el cual se procesa la respuesta, la bienvenida, se asigna la cookie y la pagina web. Después procesa el acceso y formulario a la hora de comprar los productos, actualizando el stock de los productos.
+
+Para terminar se procesa la barra de búsqueda con autocompletadon y el servidor se pone en modo "escuchar". Dicho contenido del servidor web se desarrolla en [tienda.js]() de mi directorio.
 
 
 ## Mejoras
 
+Se han implementado ciertas mejoras en la realización de esta práctica, algunas visibles y otras no tanto. Entre ellas se encuentra el stock de los diferentes productos se actualiza en la base de datos después de realizar una compra y la creación de un nuevo registro json con el inventario de la tienda para ver las modificaciones que se han realizado tras hacer un pedido respecto al registro original.
+
 ## Manual de Usuario
+
+
 
 ## Licencia
 
