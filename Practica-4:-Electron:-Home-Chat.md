@@ -15,12 +15,12 @@
 
 El Home Super Chat se ha llevado a cabo con las herramientas aprendidas en CSAAI, se ha creado una página html, donde se configura la estructura y su correspondiente documento de estilo en css. En el html, se cargan el css, el index.js y el Chat_server.js.
 
-Todos los documentos y imágenes necesarias para la visualización correcta de la pagina web, se encuentran en la carpeta [client]() dentro de la carpeta chat de la P4.
+Todos los documentos y imágenes necesarias para la visualización correcta de la pagina web, se encuentran en la carpeta [client](https://github.com/Borjatis/LTAW-Practicas/tree/main/P4/Home%20chat/client) dentro de la carpeta chat de la P4.
 
 
 ### Servidor web (back-end)
 
-En un primer momento se dispone de dos archivos javascript, index.js y Chat_server.js. Primero se va a hablar del [Chat_server.js](), es muy parecido al hecho en la práctica anterior, la 3, pero añadiéndole algunos términos.
+En un primer momento se dispone de dos archivos javascript, index.js y Chat_server.js. Primero se va a hablar del [Chat_server.js](https://github.com/Borjatis/LTAW-Practicas/blob/main/P4/Home%20chat/Chat_server.js), es muy parecido al hecho en la práctica anterior, la 3, pero añadiéndole algunos términos.
 
 Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: socket.io, http, express, colors(para el terminal) y fs, hasta aquí nada nuevo, requerimos el módulo electron, ip y process, para saber la información del sistema.  Después se define en una constante el puerto, siendo 9090, pero pudiéndose cambiar sin tener que tocar más código según las necesidades del usuario.
 
@@ -30,7 +30,7 @@ Se arranca electron, se configuran el largo y el ancho de la ventana principal d
 
 Luego se obtiene la información del sistema y se configura el archivo html que tiene que abrirse cuando inicie la aplicación de electron. Se espera a que cargue la aplicación (a veces puede tardar unos segundos).
 
-En cuanto al archivo [index.js](), primero se recuperan los elementos del html:
+En cuanto al archivo [index.js](https://github.com/Borjatis/LTAW-Practicas/blob/main/P4/Home%20chat/index.js), primero se recuperan los elementos del html:
 
 ```javascript
      const node_v = document.getElementById("info1");
@@ -66,8 +66,6 @@ npm run dist
 
 Para poner en marcha el Home Super Chat, lo primero que debes hacer es descargar en tu ordenador la carpeta [Chat]() ubicada en la carpeta P4.
 
-![]()
-
 Una vez descargada, abre un terminal localizado en la dirección donde has guardado la carpeta con los archivos del chat, y para que se instalen todos los módulos necesarios, ejecuta las instrucciones:
 
 >npm install
@@ -84,8 +82,6 @@ Abre un navegador, preferiblemente Mozilla Firefox, y busca la url localhost esc
 
 Y Wuaaaaalaah !!! Bienvenido/a al Home Super Chat :wink: . Divierte chateando, eso sí recuerda avisar a tus amigos.     
 Un saludo de tu colega Borja.
-
-
 
 
 ## Licencia
