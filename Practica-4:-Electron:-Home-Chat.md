@@ -30,7 +30,7 @@ Se arranca electron, se configuran el largo y el ancho de la ventana principal d
 
 Luego se obtiene la información del sistema y se configura el archivo html que tiene que abrirse cuando inicie la aplicación de electron. Se espera a que cargue la aplicación (a veces puede tardar unos segundos).
 
-En cuanto al archivo index.js, primero se recuperan los elementos del html:
+En cuanto al archivo [index.js](), primero se recuperan los elementos del html:
 
 ```javascript
      const node_v = document.getElementById("info1");
@@ -48,7 +48,8 @@ En cuanto al archivo index.js, primero se recuperan los elementos del html:
 
 Creamos el código QR, se extrae la información de arquitectura del sistema, plataforma, versiones... y imprimimos la url donde está el chat.
 
-Mandamos a electron los datos que queremos que imprima, como es el caso del número de usuarios en el chat,y se imprimen los mensajes de los usuarios en el display de la aplicación. Además también se aplica el funcionamiento del botón de test que envía mensajes al proceso Chat Server. ¡Estamos ready para chatear!
+Mandamos a electron los datos que queremos que imprima, como es el caso del número de usuarios en el chat,y se imprimen los mensajes de los usuarios en el display de la aplicación. Además también se aplica el funcionamiento del botón de test que envía mensajes al proceso Chat Server.      
+¡Estamos ready para chatear!
 
 
 ## Mejoras
