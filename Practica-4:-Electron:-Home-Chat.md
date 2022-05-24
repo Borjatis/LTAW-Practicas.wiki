@@ -56,7 +56,7 @@ Mandamos a electron los datos que queremos que imprima, como es el caso del núm
 
 Se han implementado ciertas mejoras en la realización de esta práctica, algunas visibles y otras no tanto. Entre las más importantes se encuentran el que se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. 
 
-Otra mejora ha sido empaquetar la app en los S.O. Linux y Windows. Gracias al package.son en mi carpeta P4 y un par de comandos se puede empaquetar en tu sistema, ya que con lo que pesa no es viable subir a github la app empaquetada. Si ejecutas estos dos comandos en el path homechat en tu terminal la aplicación se empaqueta fácilmente. 
+Otra mejora ha sido empaquetar la app en los S.O. Linux y Windows. Gracias al package.son en mi carpeta P4 y un par de comandos se puede empaquetar en tu sistema, ya que con lo que pesa no es viable subir a github la app empaquetada. Si ejecutas estos dos comandos en el terminal ubicado en el Home Super Chat la aplicación se empaqueta fácilmente. 
 ```
 npm i electron-builder --save-dev 
 npm run dist
