@@ -35,6 +35,19 @@ Se han implementado ciertas mejoras en la realización de esta práctica, alguna
 
 ## Manual de Usuario
 
+Para ejecutar e interactuar con tu super tienda de NFT de confianza, lo primero que debes hacer es descargar en tu ordenador la carpeta [Tienda mejorada]() ubicada en la carpeta P2.
+
+Una vez descargada, abre un terminal localizado en la dirección donde has guardado la carpeta con los archivos de la super tienda de NFT, y ejecuta la instrucción:
+
+> node tienda.js
+
+Una vez ya hayas hecho esto, habrás arrancado el servidor de la tienda. ¡Ahora viene la chicha!          
+Abre un navegador, preferiblemente Mozilla Firefox, y busca la url localhost escribiendo cualquiera de estas dos opciones:
+> 127.0.0.1:9090/    
+
+> localhost:9090
+
+Y Wuaaaaalaah !!! Bienvenido/a a la super comunidad NFT de Borjatis :wink: . Divierte cacharreando por tu cuenta, un saludo de tu colega Borja.
 
 
 ## Licencia
