@@ -52,7 +52,6 @@ Abre un navegador, preferiblemente Mozilla Firefox, y busca la url localhost esc
 Y Wuaaaaalaah !!! Bienvenido/a a la comunidad NFT de Borjatis :wink: . Divierte cacharreando por tu cuenta, un saludo de tu colega Borja.
 
 
-
 ## Licencia
 
 ![](https://github.com/Borjatis/LTAW-Practicas/raw/main/P0/CC-BY-SA.png)
