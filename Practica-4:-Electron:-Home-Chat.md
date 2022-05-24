@@ -67,6 +67,24 @@ Para poner en marcha el Home Super Chat, lo primero que debes hacer es descargar
 
 ![]()
 
+Una vez descargada, abre un terminal localizado en la dirección donde has guardado la carpeta con los archivos del chat, y para que se instalen todos los módulos necesarios, ejecuta las instrucciones:
+
+>npm install
+
+>npm start
+
+Una vez ya hayas hecho esto último, habrás arrancado el servidor del chat. ¡Ahora viene la chicha!
+
+Abre un navegador, preferiblemente Mozilla Firefox, y busca la url localhost escribiendo cualquiera de estas dos opciones:
+
+>127.0.0.1:9090/
+
+>localhost:9090
+
+Y Wuaaaaalaah !!! Bienvenido/a al Home Super Chat :wink: . Divierte chateando, eso sí recuerda avisar a tus amigos.     
+Un saludo de tu colega Borja.
+
+
 
 
 ## Licencia
